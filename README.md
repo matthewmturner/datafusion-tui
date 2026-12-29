@@ -27,10 +27,10 @@ All interfaces share the same execution engine, allowing you to develop locally 
 #### From crates.io (Recommended)
 ```sh
 # Core CLI and inline SQL prompt (default features: functions-parquet, s3)
-cargo install datafusion-dft
+cargo install --locked datafusion-dft
 
 # For full functionality with all features
-cargo install datafusion-dft --all-features
+cargo install --locked datafusion-dft --all-features
 ```
 
 If you don't have Rust installed, follow the [installation instructions](https://www.rust-lang.org/tools/install).
@@ -39,34 +39,34 @@ If you don't have Rust installed, follow the [installation instructions](https:/
 Common feature combinations:
 ```sh
 # Core with S3 support
-cargo install datafusion-dft --features=s3
+cargo install --locked datafusion-dft --features=s3
 
 # Data lake formats
-cargo install datafusion-dft --features=deltalake
+cargo install --locked datafusion-dft --features=deltalake
 
 # With JSON and Parquet functions
-cargo install datafusion-dft --features=functions-json,functions-parquet
+cargo install --locked datafusion-dft --features=functions-json,functions-parquet
 
 # With Arrow IPC file inspection functions
-cargo install datafusion-dft --features=functions-arrow
+cargo install --locked datafusion-dft --features=functions-arrow
 
 # With the websocket table function for streaming WebSocket messages
-cargo install datafusion-dft --features=websocket
+cargo install --locked datafusion-dft --features=websocket
 
 # With the pcap / capture table functions for querying network packet captures
-cargo install datafusion-dft --features=net
+cargo install --locked datafusion-dft --features=net
 
 # With the rocksdb_* table functions for inspecting RocksDB databases
-cargo install datafusion-dft --features=functions-rocksdb
+cargo install --locked datafusion-dft --features=functions-rocksdb
 
 # With Vortex file format support and the vortex_* inspection table functions
-cargo install datafusion-dft --features=vortex
+cargo install --locked datafusion-dft --features=vortex
 
 # With HuggingFace dataset integration
-cargo install datafusion-dft --features=huggingface
+cargo install --locked datafusion-dft --features=huggingface
 
 # With WASM UDF support
-cargo install datafusion-dft --features=udfs-wasm
+cargo install --locked datafusion-dft --features=udfs-wasm
 ```
 
 See the [Features documentation](docs/features.md) for all available features.

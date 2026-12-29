@@ -322,7 +322,7 @@ SELECT * FROM vortex_rows('data.vortex', 100, 200);
 To build with all features, you can run 
 
 ```shell
-cargo install --path . --all-features
+cargo install --locked --path crates/dft-bin --all-features
 ````
 
 [Rust Crate Features]: https://doc.rust-lang.org/cargo/reference/features.html
